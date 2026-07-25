@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: #f6f7fb;
+  color: #15161a;
+}
+
+/* Custom stepper button focus/active niceties */
+.stepper-btn {
+  transition: background-color 120ms ease, color 120ms ease, opacity 120ms ease;
+}
+
+.chip {
+  transition: border-color 120ms ease, box-shadow 120ms ease;
+}
+
+.card-select {
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
